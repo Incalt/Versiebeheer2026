@@ -1,0 +1,14 @@
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\bin\Debug\net9.0\FirstRepository.exe
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\bin\Debug\net9.0\FirstRepository.deps.json
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\bin\Debug\net9.0\FirstRepository.runtimeconfig.json
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\bin\Debug\net9.0\FirstRepository.dll
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\bin\Debug\net9.0\FirstRepository.pdb
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.AssemblyInfoInputs.cache
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.AssemblyInfo.cs
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.csproj.CoreCompileInputs.cache
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.dll
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\refint\FirstRepository.dll
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.pdb
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\FirstRepository.genruntimeconfig.cache
+C:\Users\s84965\Documents\2025-2026\Gys\Versiebeheer2026\FirstRepository\obj\Debug\net9.0\ref\FirstRepository.dll
